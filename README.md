@@ -59,15 +59,4 @@ Back up `data/db.json` and `uploads/` regularly. Do not commit or publicly share
 - Use HTTPS and a secure reverse proxy in production.
 - Use a persistent disk for `data/` and `uploads/`; ephemeral hosting filesystems will lose data on redeploy.
 - Configure a real payment provider/payment page before publishing any paid event. Payment confirmation must be checked in the provider dashboard; this site currently marks paid registrations as Pending.
-- Add a privacy notice and collect only participant details needed by the event team. Ensure the college/event organisers approve the form fields and data retention policy.
-# web-scct
-# web-scct.
-# dgs
-# Mod-Manager
-# scctweb
-# ommmsds
-# scctpayment
-# web-scct
-# Event-Manage-Website-With-Payment-Gateways
-# Event-Manage-Website-With-Payment-Gateways
-# Event-Manage-Website-With-Payment-Gateways
+
