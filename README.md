@@ -69,3 +69,4 @@ Back up `data/db.json` and `uploads/` regularly. Do not commit or publicly share
 # scctpayment
 # web-scct
 # Event-Manage-Website-With-Payment-Gateways
+# Event-Manage-Website-With-Payment-Gateways
